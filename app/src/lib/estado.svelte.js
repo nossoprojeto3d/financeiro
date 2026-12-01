@@ -9,7 +9,7 @@ import { ordenarFiados, categoriaPadraoFiado, falta } from './fiados.js'
 import { novoPendente, juntarComFila, lerFila, gravarFila } from './fila.js'
 import { ordenarContas, vezesDa, mesFinal, parcelaDe } from './contas.js'
 
-export const VERSAO = '5.2.0'
+export const VERSAO = '5.2.1'
 
 export const S = $state({
   fase: 'carregando', // 'carregando' | 'login' | 'trava' | 'app' | 'semrede'
